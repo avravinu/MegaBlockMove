@@ -1,0 +1,13 @@
+# Core dependencies for imageToCode.py
+opencv-python>=4.8.0
+numpy>=1.24.0
+Pillow>=9.5.0
+paddleocr==2.7.0
+
+# PaddlePaddle backend is required but installed separately depending on your platform/GPU.
+# For CPU-only:
+#   pip install paddlepaddle==2.6.1
+# For NVIDIA GPU (choose build per your CUDA version):
+#   pip install paddlepaddle-gpu==2.6.1.post120  # example; see docs for correct wheel
+# See installation guide: https://www.paddlepaddle.org.cn/
+
